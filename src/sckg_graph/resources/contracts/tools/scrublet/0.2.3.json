@@ -1,0 +1,21 @@
+{
+  "contract_id": "scrublet:0.2.3",
+  "contract_version": "demo-v1",
+  "tool_name": "Scrublet",
+  "tool_version": "0.2.3",
+  "task": "doublet detection",
+  "language": "Python",
+  "environment_id": "scrna-python",
+  "wrapper_id": "scrublet_demo",
+  "input_object": "AnnData",
+  "required_fields": ["raw count matrix"],
+  "output_artifacts": ["doublet_score", "predicted_doublet"],
+  "source_review_status": "reviewed",
+  "execution_critical_fields_reviewed": true,
+  "wrapper_status": "smoke_passed",
+  "environment_status": "smoke_passed",
+  "execution_status": "integration_passed",
+  "scientific_validation_status": "demo_contract_only",
+  "enabled_for_execution": false,
+  "source_refs": ["https://github.com/swolock/scrublet"]
+}

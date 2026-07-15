@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sckg-graph"
+version = "0.1.0"
+description = "Evidence-governed knowledge graph toolkit for single-cell omics software"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "All Rights Reserved"}
+authors = [{name = "SCKG contributors"}]
+keywords = ["knowledge-graph", "single-cell", "bioinformatics", "neo4j", "evidence-governance"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = ["pydantic>=2.8,<3"]
+
+[project.optional-dependencies]
+neo4j = ["neo4j>=5.20,<7"]
+all = ["neo4j>=5.20,<7"]
+dev = ["ruff>=0.6"]
+
+[project.scripts]
+sckg-graph = "sckg_graph.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sckg_graph = ["resources/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

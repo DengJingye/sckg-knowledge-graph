@@ -1,0 +1,13 @@
+{
+  "environment_id": "scrna-python",
+  "environment_type": "python-venv",
+  "platform": "Linux/macOS",
+  "architecture": "x86_64/arm64",
+  "qualification_status": "integration_passed",
+  "integration_test_passed": true,
+  "enabled_for_execution": false,
+  "package_versions": {
+    "python": ">=3.10",
+    "scrublet": "0.2.3"
+  }
+}

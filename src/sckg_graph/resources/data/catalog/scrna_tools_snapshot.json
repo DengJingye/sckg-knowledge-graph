@@ -1,0 +1,74 @@
+{
+  "fetched_at": "2026-07-16T00:00:00Z",
+  "schema_version": "sckg-demo-catalog-v1",
+  "source_url": "https://www.scrna-tools.org/data/tools.json",
+  "tool_count": 6,
+  "tools": [
+    {
+      "Tool": "Scrublet",
+      "Categories": ["QualityControl"],
+      "Description": "Computational doublet detection for single-cell transcriptomic data.",
+      "Platform": "Python",
+      "Code": "https://github.com/swolock/scrublet",
+      "GitHub": "swolock/scrublet",
+      "License": "MIT",
+      "Publications": [],
+      "Preprints": []
+    },
+    {
+      "Tool": "scVelo",
+      "Categories": ["Ordering", "Visualisation"],
+      "Description": "RNA velocity analysis for single-cell transcriptomics.",
+      "Platform": "Python",
+      "Code": "https://github.com/theislab/scvelo",
+      "GitHub": "theislab/scvelo",
+      "License": "BSD-3-Clause",
+      "Publications": [],
+      "Preprints": []
+    },
+    {
+      "Tool": "Scanpy",
+      "Categories": ["Clustering", "DimensionalityReduction", "Normalisation", "Visualisation"],
+      "Description": "Python toolkit for scalable single-cell gene expression analysis.",
+      "Platform": "Python",
+      "Code": "https://github.com/scverse/scanpy",
+      "GitHub": "scverse/scanpy",
+      "License": "BSD-3-Clause",
+      "Publications": [],
+      "Preprints": []
+    },
+    {
+      "Tool": "Seurat",
+      "Categories": ["Classification", "Clustering", "Integration", "Normalisation", "Visualisation"],
+      "Description": "R toolkit for single-cell genomics analysis and integration.",
+      "Platform": "R",
+      "Code": "https://github.com/satijalab/seurat",
+      "GitHub": "satijalab/seurat",
+      "License": "GPL-3.0",
+      "Publications": [],
+      "Preprints": []
+    },
+    {
+      "Tool": "Harmony",
+      "Categories": ["Integration", "DimensionalityReduction"],
+      "Description": "Integration method for correcting dataset-specific effects.",
+      "Platform": "R/Python",
+      "Code": "https://github.com/immunogenomics/harmony",
+      "GitHub": "immunogenomics/harmony",
+      "License": "GPL-3.0",
+      "Publications": [],
+      "Preprints": []
+    },
+    {
+      "Tool": "cell2location",
+      "Categories": ["Classification", "Integration"],
+      "Description": "Bayesian mapping of cell types in spatial transcriptomics data.",
+      "Platform": "Python",
+      "Code": "https://github.com/BayraktarLab/cell2location",
+      "GitHub": "BayraktarLab/cell2location",
+      "License": "Apache-2.0",
+      "Publications": [],
+      "Preprints": []
+    }
+  ]
+}
