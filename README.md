@@ -75,6 +75,20 @@ sckg-graph rank --task "doublet detection" --modality "scRNA-seq" --verified-onl
 sckg-graph visualize --max-nodes 200
 ```
 
+生成结果默认位于 `outputs/graph.html`，可直接用浏览器打开。界面是零前端依赖的单文件工作台，支持：
+
+- 按名称、节点 ID 和属性搜索，并保留一跳邻居作为上下文；
+- 按节点类型和治理层筛选；
+- 缩放、平移、拖动节点和控制最大显示数量；
+- 点击节点查看治理信息、属性、相邻关系并沿关系跳转；
+- 使用 `--type` 预筛实体类型，使用 `--max-nodes` 控制大图导出规模。
+
+例如只导出工具、任务和模态节点：
+
+```bash
+sckg-graph visualize --type Tool --type Task --type Modality --max-nodes 500
+```
+
 ## 输入数据
 
 默认数据目录为 `data/`。构建器会按存在情况读取：

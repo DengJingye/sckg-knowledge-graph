@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -89,8 +90,21 @@ class GraphTests(unittest.TestCase):
             html_path = render_snapshot_html(output, tmp_path / "graph.html")
             document = html_path.read_text(encoding="utf-8")
             self.assertIn("<svg", document)
-            self.assertIn("showDetail", document)
+            self.assertIn('id="searchInput"', document)
+            self.assertIn('id="nodeLimit"', document)
+            self.assertIn('id="inspectorContent"', document)
+            self.assertIn("addEventListener('wheel'", document)
+            self.assertIn("data-filter-kind=\"type\"", document)
             self.assertNotIn("https://cdn", document)
+            payload_match = re.search(
+                r'<script id="graphData" type="application/json">(.*?)</script>',
+                document,
+                re.DOTALL,
+            )
+            self.assertIsNotNone(payload_match)
+            payload = json.loads(payload_match.group(1))
+            self.assertEqual(payload["summary"]["renderedNodes"], len(payload["nodes"]))
+            self.assertEqual(payload["summary"]["renderedEdges"], len(payload["edges"]))
 
 
 if __name__ == "__main__":
